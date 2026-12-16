@@ -115,7 +115,3 @@ Then choose **Run All**. `urbandata.csv` must stay in the same folder as the not
 ## Version history
 
 The work went through three notebook versions; see [`CHANGELOG.md`](CHANGELOG.md). Results are the same in all three. The later versions changed the order of the cleaning and split steps, the model-selection rule (1 SD → one standard error) and the histogram bins.
-
-## AI use
-
-The code and poster were developed with AI assistance, as permitted by the module's statement on the use of AI.
